@@ -3,6 +3,7 @@ a list of simple mapping tools for putting things on maps
 
 Often people come to me with some very simple mapping needs: they just want to get some points on a web map, or maybe a few points and polygons. I'm so used to building fairly complicated mapping systems, I don't really know what to suggest for the simple use case. Here is a list of some options, so I know what to suggest next time someone asks. I will keep adding to this list, but I won't always check to see if the older entries on this list still work.
 
+* https://SquidMaps.io is a recent option that looks great (launched in Oct 2026)
 * https://felt.com is a new tool that aims to solve this exact problem, and does it very well!
 * If you speak French, https://GoGoCarto.fr looks like a good choice
 * Google My Maps is what I used to use all the time. It still kinda works, but it's hard to find: https://www.google.com/mymaps
